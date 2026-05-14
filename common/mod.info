@@ -1,0 +1,6 @@
+name=Towing the Line
+id=TowingTheLine
+description=Renders a visible chain or rope between a towing vehicle and whatever it's hauling. No more invisible connections — if you're dragging something, you'll see it.
+author=Ryan
+modversion=0.1
+pzversion=42
